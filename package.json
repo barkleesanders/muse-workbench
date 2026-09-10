@@ -1,0 +1,17 @@
+{
+  "name": "muse-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An independent agent workbench and evidence-based field guide to Muse runtime design",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs serve",
+    "test": "node --test test/*.test.mjs",
+    "docs": "node scripts/build-docs.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}

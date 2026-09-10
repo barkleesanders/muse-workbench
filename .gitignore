@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.har
+*.apk
+*.ipa
+*.elf
+*.log
+state/
+coverage/
+test-results/
+*.tgz

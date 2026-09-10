@@ -1,0 +1,465 @@
+{
+  "scope": "Provenance index of private investigation artifacts. Raw binary, decompiled source, account data and credentials are deliberately not distributed. Hashes identify the original records; they are not independent proof of every interpretation.",
+  "artifacts": [
+    {
+      "file": "agent-record-depth-proof.json",
+      "sha256": "b593bae6ee68c5105f02a600edfd7e390b0192c21965afa6ee93bd9833f8764c",
+      "capturedAt": "2026-09-09T06:37:28.050Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Full Rust source",
+        "Hosted inference implementation",
+        "Complete build recipe",
+        "Main-model weights",
+        "Live service entitlement",
+        "Exact scheduler beyond this recovered path"
+      ]
+    },
+    {
+      "file": "avocado-spark-identity-proof.json",
+      "sha256": "57e7aad4d9977ae753dfc5d6430e8ab0943ff30cb1695b6472eed71519197e0f",
+      "capturedAt": "2026-09-09T04:17:52.285Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static client behavior, not a live inference trace.",
+        "No proof that 5.14 equals public Muse Spark 1.3.",
+        "No recovered weights, architecture, training recipe or hosted deployment digest."
+      ]
+    },
+    {
+      "file": "checkpoint-control-proof.json",
+      "sha256": "6cf66188c7b0b6c20c0201d62ed465db3d7136b90c7bf98e5a64236bf8bf6706",
+      "capturedAt": "2026-09-09T07:40:56.943Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Original Rust source is not recovered; source paths and locations are compiled metadata.",
+        "Exact SQL statement, transaction guarantees, replay-reason enum names and full restart procedure require further recovery.",
+        "The 23-way switch formats execution-kind names, not cancellation reason names. Do not equate these enum domains.",
+        "No live VM/Frida trace or persistence-after-reboot experiment performed.",
+        "Hosted inference implementation, complete image recipe, main model weights, live entitlement and exact overall scheduler remain incomplete."
+      ]
+    },
+    {
+      "file": "checkpoint-priority-proof.json",
+      "sha256": "99fe3a1fd165cc0a46d36a298c7cab5430e7629e184cf33ee89d81f9884149cc",
+      "capturedAt": "2026-09-09T11:43:50.422Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static reconstruction; direct VM relay returned connection refused on this turn. Frida was not attached.",
+        "Flags 1 through 6 are retained as raw bytes; no semantic names assigned without tracing consumers.",
+        "All nested equality helpers and global fairness remain unproven; no live concurrency/isolation measurement.",
+        "Original Rust source, hosted inference implementation, complete build recipe, main weights and account entitlement remain unrecovered."
+      ]
+    },
+    {
+      "file": "checkpoint-reason-proof.json",
+      "sha256": "67459fb6c825c5598b035d89430554b9be7b88eadfee2654217f4b40c99527e9",
+      "capturedAt": "2026-09-09T08:44:11.728Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static analysis of the captured runtime, not a live observation of cancellation events.",
+        "The labels identify why replay is forbidden, not how every trigger is detected or whether all other side effects are idempotent.",
+        "No fairness, timeout duration, or complete scheduler behavior is established by this enum."
+      ]
+    },
+    {
+      "file": "checkpoint-replacement-proof.json",
+      "sha256": "02fbc4bec7a24dcaa9ab2dd05c536b2aa03fe079ca3df31bf54400d7f57fc6be",
+      "capturedAt": "2026-09-09T09:43:50.680Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static reconstruction, no live database traffic or concurrency experiment.",
+        "Digest algorithm identification and the predicate supplying the internal_handoff exception require further tracing.",
+        "These ordering constraints do not establish global fairness, complete scheduling policy or all transaction isolation behavior."
+      ]
+    },
+    {
+      "file": "checkpoint-write-proof.json",
+      "sha256": "ff530c4a15bd6d5716fef8a53fdf896b5df99a95c36c90f0edd0be35cc8c8f4a",
+      "capturedAt": "2026-09-09T08:44:35.519Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static reconstruction of the captured binary; no live database transaction was observed.",
+        "SQL mode before_inference alone does not establish replay eligibility; payload disposition is separate.",
+        "Individual reason names and the successor guard are resolved separately in checkpoint-reason-proof.json; this artifact covers the write path.",
+        "This establishes part of checkpoint transition behavior, not the complete scheduler."
+      ]
+    },
+    {
+      "file": "event-policy-effects-proof.json",
+      "sha256": "f12c6db6ec9ecd0855ad2a18cba6933a3cf0283990db1e29703c377000c93b7b",
+      "capturedAt": "2026-09-09T12:38:04.070Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static client reconstruction, not a live database trace or durability/concurrency experiment.",
+        "Context byte +0x2b2 and remaining policy flag semantic names are not fully mapped.",
+        "No full Rust source, hosted inference implementation, full image recipe, main model weights or current service entitlement recovered."
+      ]
+    },
+    {
+      "file": "extension-registry-proof.json",
+      "sha256": "9474c2c97dbc5e3349d684bce2650c922bdcfefe87f9f5446f54efe8c44d228b",
+      "capturedAt": "2026-09-09T13:49:49.313Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static analysis of the captured ELF; no current live registry or tool execution measured.",
+        "Descriptor text states intended tool behavior; dispatch and terminal behavior require implementation tracing.",
+        "Overlapping tool-name resolution and full scheduler behavior remain unproven.",
+        "Original Rust source, hosted inference implementation, exact deployed model weights, complete build recipe and account entitlement are not recovered by this proof."
+      ]
+    },
+    {
+      "file": "inference-profile-selection-proof.json",
+      "sha256": "27e537ebda418c8db4329e7a5dc5e21351c0e58a5905c437bc102c5a8cd5aa52",
+      "capturedAt": "2026-09-09T05:08:10.819Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Associated profile strings do not establish hosted model checkpoint versions or architecture.",
+        "All 27 decoded profiles and default have selectsResponses byte zero; the branch exists but these bytes do not select it. The separate explicit ipnext_responses provider is distinct.",
+        "Other profile flag semantics remain unassigned.",
+        "No inference was executed, no entitlement was established, and no model weights were recovered by this extraction."
+      ]
+    },
+    {
+      "file": "native-media-content-proof.json",
+      "sha256": "869fe3166e40549e1a48b3134bc4d9de2be49a593505255ca46c487c45f7c01c",
+      "capturedAt": "2026-09-09T05:54:31.070Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": []
+    },
+    {
+      "file": "native-message-contracts-proof.json",
+      "sha256": "47b1114920092d9c13df54bd39f465ffce4af8b4995e95e0c5e1ca8c8f85a893",
+      "capturedAt": "2026-09-09T05:40:21.256Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Exact variant 1 mapping",
+        "Complete tool-name normalization",
+        "Full media acceptance policy",
+        "Runtime wire verification",
+        "Full original source, hosted inference, build recipe, main-model weights, entitlement and scheduler"
+      ]
+    },
+    {
+      "file": "native-reasoning-wire-proof.json",
+      "sha256": "4de18a145b7a859c6aff484cae7296dedf38ac87bd4220d66d08518e37be0c0c",
+      "capturedAt": "2026-09-09T05:28:23.249Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Original Rust source",
+        "Hosted inference implementation",
+        "Complete build recipe",
+        "Model weights or ancestry",
+        "Active account entitlement",
+        "Exact scheduler",
+        "Runtime validity of reconstructed payload"
+      ]
+    },
+    {
+      "file": "native-tool-media-contracts-proof.json",
+      "sha256": "318b685af3c0a61a10d72056c3c648a923aa1b6daef8fbb2b583443b09ff33e6",
+      "capturedAt": "2026-09-09T05:54:31.266Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Full Rust source",
+        "Hosted inference implementation",
+        "Complete reproducible build recipe",
+        "Main model weights and exact checkpoint",
+        "Actual account service entitlement",
+        "Complete scheduler semantics"
+      ]
+    },
+    {
+      "file": "native-voice-purpose-policy-proof.json",
+      "sha256": "b004070d0bcea7653ab54f8eed380b85fb5a4d0eab27544b0dfe558fbab50ad8",
+      "capturedAt": "2026-09-09T05:35:21.281Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Full original Rust source",
+        "Hosted inference implementation",
+        "Complete reproducible build recipe",
+        "Main-model weights",
+        "Actual account service entitlement",
+        "Exact scheduler"
+      ]
+    },
+    {
+      "file": "priority-routing-proof.json",
+      "sha256": "98a8374bce37b6597430f39003e4b4febfc0ee0bd8851b2d2221f4da948aeac2",
+      "capturedAt": "2026-09-09T07:35:26.625Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Routing is classified at the post-normalization payload tag. Browser handling can transform the original submission.",
+        "Queue capacity is not an agent count or model concurrency limit. This proves this worker path, not the entire scheduler.",
+        "Numeric tags are binary-layout values, not stable API values. Exact original Rust names remain unknown.",
+        "Static reconstructed C and instruction evidence, not original Rust source or a live Frida trace.",
+        "Full Rust source, hosted inference implementation, complete build recipe, model weights, account entitlement and exact global scheduler remain incomplete."
+      ]
+    },
+    {
+      "file": "scheduler-cancellation-proof.json",
+      "sha256": "ffc4cddf6a1834bd02b7ee9a83a2b2f67bf3789bc350ce3cd84bbc30daf77c84",
+      "capturedAt": "2026-09-09T17:13:51.345Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static evidence from the copied executable, not observed writes to the live database.",
+        "This cancellation operation does not establish how running executions are interrupted.",
+        "The complete grant revocation request, quarantine state transitions and full scheduler remain unresolved.",
+        "Full original application source, hosted inference service, complete build recipe, main model weights and actual entitlement remain unrecovered."
+      ]
+    },
+    {
+      "file": "scheduler-catchup-link-proof.json",
+      "sha256": "f3eb526b12697d9d7690bf4e858e0cf1e745d5d1c4c30ec065ed06cd3533f3b7",
+      "capturedAt": "2026-09-09T16:34:50.399Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static binary evidence, not a live execution trace.",
+        "No main model weights, full original Rust source, hosted inference implementation, complete build recipe, entitlement grant, or complete scheduler recovered."
+      ]
+    },
+    {
+      "file": "scheduler-collector-proof.json",
+      "sha256": "5170322b205267664ed86ef436c2ae47c1afeaee1b8bf0bde8ea57f6837bbd66",
+      "capturedAt": "2026-09-09T16:14:56.809Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "ec51230 C output extends beyond its unwind extent on the overflow/panic path; only the bounded assembly is trusted for that extent.",
+        "scheduler-definition-render.c has an unresolved switch and does not yet establish the policy-field linkage.",
+        "No Frida or live scheduler test performed. No server-side weights or source recovered."
+      ]
+    },
+    {
+      "file": "scheduler-companion-proof.json",
+      "sha256": "0ca1c201d62ef45620e960637fa91ec0844ef0637d729135ba08ea81246d7662",
+      "capturedAt": "2026-09-09T14:47:29.492Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Reconstructed C is not original Rust source. Resolving switches does not recover all called functions.",
+        "Registration and local branches do not prove this setup ran on the current account or VM.",
+        "Invocation and terminal behavior of nothing_to_report and notify_main_agent remain untraced.",
+        "Full source, hosted inference service, complete build recipe, weights, entitlement and exact scheduler remain incomplete."
+      ]
+    },
+    {
+      "file": "scheduler-context-depth-proof.json",
+      "sha256": "e3086f616f321ca7514cd6e2f60cd7fbcdc016e320839a76b453622b271e29a5",
+      "capturedAt": "2026-09-09T06:14:17.095Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Async function artifacts retain unresolved nested switches and unreachable/overlapping instruction warnings. Only the stated local instruction and data-flow slices are claimed.",
+        "Filenames containing child, spawn or root are investigation labels, not recovered Rust symbol names.",
+        "Definition tool lists do not prove final tool loading, authorization, or enforcement. In particular, omission of subagent.spawn at depth2 is not proof of a global maximum depth.",
+        "Original assignment or increment of the carried integer at async object +0x3e8 is not yet recovered.",
+        "Nine constructor call sites are candidate coverage from rel32/GOT scanning and validated call instructions, not a proof that indirect calls cannot exist.",
+        "No exact scheduler, original full Rust source, hosted inference implementation, full build recipe, model weights, or account entitlement has been recovered by this proof.",
+        "Direct SSH retry timed out during banner exchange this turn; Frida was not attached."
+      ]
+    },
+    {
+      "file": "scheduler-grant-wire-proof.json",
+      "sha256": "d55224b766c1910492340b26fa5cdbf2789a644d8ab6ebf998266c0d96a842d0",
+      "capturedAt": "2026-09-09T17:27:26.679Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static analysis only. No administrative request was transmitted and no grant was changed.",
+        "scheduler-grant-request-bounded.c retains a type-propagation warning; protocol claims use instruction, literal and jump-table evidence rather than its inferred C structure types.",
+        "scheduler-grant-response-bounded.c and the response portion of scheduler-grant-wire-codec.c contain corrupted prior decompilations; use scheduler-grant-response-rebuilt.c instead.",
+        "The socket protocol does not prove the server implementation or its access policy.",
+        "Quarantine transitions, complete scheduler, original application source, hosted inference service, build recipe, main model weights and actual entitlement remain incomplete."
+      ]
+    },
+    {
+      "file": "scheduler-occurrence-proof.json",
+      "sha256": "e917fd3797b862a22eb910ec241eb43bbeb399741d51e5d4ed3f52c616e53ec3",
+      "capturedAt": "2026-09-09T15:38:57.365Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Decompiler output is C-like reconstruction, not original Rust source.",
+        "Validation de4e6a0 retains a type-propagation warning; pointer types are not authoritative.",
+        "Full timezone alias resolution, wake eligibility, queue admission and retry dispatch remain incomplete.",
+        "No model weights, hosted inference implementation or service entitlement recovered by this pass."
+      ]
+    },
+    {
+      "file": "scheduler-persistence-proof.json",
+      "sha256": "686dfe87fab9b2286a96bf261309a64384af370f0ae62200b518a942623d4de6",
+      "capturedAt": "2026-09-09T16:53:16.510Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static evidence from the downloaded binary, not a live database or inference trace.",
+        "Connection acquisition/begin, rollback driver, retry classification, and cancellation helper details require further tracing.",
+        "Full Rust source, hosted inference service, complete build recipe, main model weights, entitlement and full scheduler remain unrecovered."
+      ]
+    },
+    {
+      "file": "scheduler-reactivation-proof.json",
+      "sha256": "e87c1b87d0c585fe4e94eacd42c813fc854c336c3af80ab54c030894ff2d09ee",
+      "capturedAt": "2026-09-09T17:50:11.844Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static recovery of this downloaded binary, not a live database or inference trace.",
+        "de31320 has a Ghidra type-propagation warning; assembly remains the evidence for its offsets.",
+        "The snapshot database polling helper de97f70 still has an unrecovered dispatch table and is not claimed fully decoded.",
+        "This establishes the revocation candidate predicate, not every scheduler state transition or eventual reactivation guarantee.",
+        "Earlier wrong-entry probes de21320 and de20c10 in scheduler-snapshot-loader.c are excluded."
+      ]
+    },
+    {
+      "file": "scheduler-request-proof.json",
+      "sha256": "cb7bda1de274a437c1410656c9c6346c761da54486002208b8084ff8ba2d45f0",
+      "capturedAt": "2026-09-09T15:12:46.767Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Original Rust identifiers and source are not recovered by these C-like exports.",
+        "Action-specific requirements, permitted schedule values, timezone behavior, timing and retry execution are downstream and unproven by this parser.",
+        "Relative call byte candidates are cross-referenced with decompiled calls; only builderCall is independently checked against an instruction export here.",
+        "Delivery entry schema remains untraced.",
+        "No live VM or hosted inference connection was established in this pass."
+      ]
+    },
+    {
+      "file": "scheduler-successor-proof.json",
+      "sha256": "f6a45658bb462e262a407315cf8668f2ac48b57f038424b0e1535f5c570712f8",
+      "capturedAt": "2026-09-09T16:07:46.599Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static client binary, not original Rust source or a live scheduling test.",
+        "The first function in scheduler-successor-helpers.c is the incomplete initial attempt; scheduler-successor-bounded.c supersedes it.",
+        "de1b4d0 is recovered but its complete state transition semantics are not yet analyzed.",
+        "Live relay probe returned connection refused; no Frida attachment was performed.",
+        "Hosted inference, weights, entitlement and complete image/build reconstruction remain incomplete."
+      ]
+    },
+    {
+      "file": "scheduler-time-preservation-proof.json",
+      "sha256": "3e18476de7b715cd977dc17cb3a176f22e3c0e489b916ca8749d907522034053",
+      "capturedAt": "2026-09-09T17:56:41.579Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static binary recovery, not a live restart or schedule-edit test.",
+        "Meaning of candidate value+0x99 and incoming mode byte remains unresolved; do not equate the mode with restart.",
+        "The complete set of recalculation gates and downstream de32900 transformations remain unproven.",
+        "These functions do not establish durable execution, exactly-once dispatch, or VM lifetime."
+      ]
+    },
+    {
+      "file": "scheduler-transaction-retry-proof.json",
+      "sha256": "553a32111b923e7a0b73b46906ce962250b1999a1b5ba56c4aac6cf55a022c9c",
+      "capturedAt": "2026-09-09T17:07:03.498Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static binary evidence; no live Muse inference or database trace.",
+        "Published dependency source is not the original Muse application source and does not exclude private dependency patches.",
+        "Full application Rust source, hosted inference service, complete build recipe, main model weights, entitlement and full scheduler remain unrecovered."
+      ]
+    },
+    {
+      "file": "sentinel-response-quarantine-proof.json",
+      "sha256": "23a3fecad8697757ed527659fe02ffa316b747a938501a7e57e18dcda3835398",
+      "capturedAt": "2026-09-09T17:34:43.353Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Static binary evidence; no live Sentinel response or administrative operation was invoked.",
+        "Response names describe client protocol variants, not account entitlement or proof that every corresponding server feature is enabled.",
+        "Quarantine evidence establishes this candidate exclusion path; full lifecycle, quarantine release conditions, and every scheduler branch remain incomplete.",
+        "Inferred C types in scheduler-grant-request-bounded.c remain unreliable; acceptance is corroborated by machine instructions.",
+        "No recovery claim for original Rust source, hosted inference implementation, full image build recipe or main model weights."
+      ]
+    },
+    {
+      "file": "spawn-enforcement-proof.json",
+      "sha256": "8664482e6127bbcd2b0e91fd8d25a4dde29f8f929521c6e672ca66fdfdcae595",
+      "capturedAt": "2026-09-09T06:24:08.082Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "The expanded whole spawn function decompilation timed out; its machine-code slices are the authority for the depth check.",
+        "The type validator is a recovered rejection check, not a complete map of every service entitlement or permission.",
+        "Original source names, exact overall scheduler order/concurrency, hosted inference code, weights, full build inputs and current account entitlement remain unrecovered.",
+        "No current runtime behavior, VM reachability or Frida attachment is asserted."
+      ]
+    },
+    {
+      "file": "spawn-handoff-proof.json",
+      "sha256": "9d114f6043dd7ae7f6e440c5c095dec47db572beb0ec109debe8bff9158f1fb6",
+      "capturedAt": "2026-09-09T06:56:18.599Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "No VM execution this pass: direct SSH through Oracle returned connection reset before authentication; Frida has not attached.",
+        "Deadline construction and duration, final dispatch consumer, response producer and exact scheduler policies remain under tracing.",
+        "Control-flow reconstruction does not restore Rust identifiers, types, comments or every branch semantic.",
+        "Full Rust source, hosted inference implementation, complete build recipe, main model weights and live entitlement remain unrecovered."
+      ]
+    },
+    {
+      "file": "spawn-input-policy-proof.json",
+      "sha256": "2fa4caad07d6ffca8184380961340d0a5986b85e343e5b49993ce81c15bf1468",
+      "capturedAt": "2026-09-09T06:43:06.694Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "No full scheduler recovery claim",
+        "No recovered original Rust source",
+        "Hosted inference, main-model weights, full build recipe and live entitlement still incomplete",
+        "Existing depth-limit proof remains scoped to this path"
+      ]
+    },
+    {
+      "file": "worker-channel-contract-proof.json",
+      "sha256": "fbe1e5562999d598c875f125ed79138e03e135cd395468bff3964c5733729122",
+      "capturedAt": "2026-09-09T07:21:27.248Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Decompiled C is not original Rust source. Function names are investigator labels.",
+        "Follow-up worker-lifecycle-proof.json links pair+0 to capacity64 and pair+8 to capacity8 through runtime allocation and boxed future initialization. Restriction is tied to an optional task originating in aquila_admission.rs, not proven for all Muse work. Sender message classification remains unresolved.",
+        "No live trace or Frida attachment. Full scheduler, hosted inference implementation, build recipe, weights and account entitlement remain incomplete."
+      ]
+    },
+    {
+      "file": "worker-lifecycle-proof.json",
+      "sha256": "64e42677163be51b508db65f1191c7f1b805a1ab5b68780e201eefbd0db5061c",
+      "capturedAt": "2026-09-09T07:20:39.823Z",
+      "binarySha256": "3e69ec390b04b492c7f019aa12dd4eb0638a6fc65082b9e6d4495f4a4aeecd23",
+      "method": "Saved static investigation; no live service claim",
+      "limitations": [
+        "Task spawn source location is aquila_admission.rs:41. The meaning of Aquila and complete payload semantics remain unresolved. Do not generalize restriction to all Muse work.",
+        "Current-thread/multi-thread filenames are provisional labels for two runtime allocation paths; queue linkage does not depend on those names.",
+        "Static dataflow, not a live Frida trace. Sender classification for each queue and global fairness still require recovery.",
+        "No original Rust source, hosted inference implementation, complete build recipe, model weights or verified account entitlement recovered by this pass."
+      ]
+    }
+  ]
+}
