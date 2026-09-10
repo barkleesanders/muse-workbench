@@ -28,6 +28,14 @@ That option fetches and runs Meta's official installer, which may update your sh
 
 This checkout currently supplies a local installation command. A public download one-liner needs a published repository/release; no nonexistent download URL is advertised here.
 
+A release archive also contains the complete installer, runtime, guide, and magazine. After downloading the archive, a single command installs and starts it without a Git checkout:
+
+```bash
+npm exec --offline --yes --package ./muse-workbench-0.1.0.tgz -- muse-workbench-setup --start
+```
+
+The archive requires Node.js 22 or newer with npm. `--offline` uses the file you downloaded; it does not contact the npm registry. The optional `--with-muse` flag still downloads the separate official Muse installer. Public release hosting remains pending.
+
 Custom paths and ports:
 
 ```bash
@@ -191,3 +199,13 @@ WORKBENCH_TEST_MUSE="$(command -v muse)" npm test
 For browser validation, install Playwright 1.57 or newer as a development tool and its Chromium browser, then run `node scripts/browser-test.mjs`. Set `CHROME_BIN` to an existing Chrome executable if needed. The script exercises bot/chat/task creation, reload persistence, expanded event details, mobile overflow, and magazine print layout. Artifacts go to a temporary directory or `WORKBENCH_BROWSER_OUTPUT`.
 
 Contribute original implementations and scoped, reproducible findings. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+
+## Preparing a release archive
+
+Run the development checks above, then build the allowlisted package into a directory outside this checkout:
+
+```bash
+npm pack --pack-destination /path/to/release-output
+```
+
+Inspect the archive manifest and test its installation using a fresh prefix and state directory before publishing it. npm generates `muse-workbench-0.1.0.tgz`; its setup command copies the application into the selected prefix, so the npm cache is not the installed application's home. The package remains marked private to prevent accidental publication to the npm registry. GitHub release hosting is a separate publication step.

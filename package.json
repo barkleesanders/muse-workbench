@@ -5,6 +5,23 @@
   "type": "module",
   "description": "An independent agent workbench and evidence-based field guide to Muse runtime design",
   "license": "MIT",
+  "bin": {
+    "muse-workbench-setup": "scripts/install.mjs"
+  },
+  "files": [
+    "src/",
+    "public/",
+    "docs/",
+    "evidence/",
+    "scripts/",
+    "test/",
+    "install.sh",
+    "magazine.html",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md"
+  ],
   "engines": {
     "node": ">=22"
   },
