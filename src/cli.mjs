@@ -1,8 +1,16 @@
 #!/usr/bin/env node
 import { spawnSync } from 'node:child_process';
-import { cpSync, existsSync, mkdirSync, readFileSync, unlinkSync } from 'node:fs';
+import {
+  chmodSync,
+  cpSync,
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  unlinkSync,
+} from 'node:fs';
 import { homedir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { startServer } from './server.mjs';
 
 const args = process.argv.slice(2);
@@ -85,8 +93,19 @@ try {
     const dest = resolve(target);
     if (existsSync(dest) || dest === dir || dest.startsWith(`${dir}/`))
       throw new Error('Backup destination must be a new directory outside state.');
-    mkdirSync(dest, { recursive: true, mode: 0o700 });
-    cpSync(dir, dest, { recursive: true, force: false, errorOnExist: true });
+    // Create only the destination itself without `recursive`, so a destination that
+    // appears after the check above still fails with EEXIST instead of being reused.
+    mkdirSync(dirname(dest), { recursive: true, mode: 0o700 });
+    mkdirSync(dest, { mode: 0o700 });
+    chmodSync(dest, 0o700);
+    // Copy the entries, not the state directory onto dest: Node 24+ rejects copying a
+    // directory onto an existing one when errorOnExist is set.
+    for (const name of readdirSync(dir))
+      cpSync(join(dir, name), join(dest, name), {
+        recursive: true,
+        force: false,
+        errorOnExist: true,
+      });
     console.log(`Backup copied to ${dest}. Treat it as private; it includes prompts and outputs.`);
   } else if (command === 'help') {
     console.log(
