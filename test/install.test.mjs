@@ -5,7 +5,9 @@ import {
   mkdtempSync,
   readdirSync,
   readFileSync,
+  readlinkSync,
   statSync,
+  symlinkSync,
   unlinkSync,
   writeFileSync,
 } from 'node:fs';
@@ -76,4 +78,22 @@ test('backup uses a new destination and refuses live state', async (_t) => {
   assert.equal(statSync(existing).mode & 0o777, existingMode);
   assert.equal(run(join(state, 'nested')).status, 1);
   assert.deepEqual(readdirSync(state).sort(), ['extra', 'hello']);
+});
+
+test('backup keeps symlinks, including one with a missing target', () => {
+  const base = mkdtempSync(join(tmpdir(), 'workbench-backup-links-')),
+    state = join(base, 'state'),
+    dest = join(base, 'backup');
+  mkdirSync(state);
+  writeFileSync(join(state, 'target'), 'world');
+  symlinkSync('target', join(state, 'relative'));
+  symlinkSync(join(base, 'missing'), join(state, 'dangling'));
+  const result = spawnSync(
+    process.execPath,
+    [join(root, 'src/cli.mjs'), 'backup', dest, '--state', state],
+    { encoding: 'utf8' },
+  );
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(readlinkSync(join(dest, 'relative')), join(state, 'target'));
+  assert.equal(readlinkSync(join(dest, 'dangling')), join(base, 'missing'));
 });

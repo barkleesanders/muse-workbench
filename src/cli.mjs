@@ -7,6 +7,8 @@ import {
   mkdirSync,
   readdirSync,
   readFileSync,
+  readlinkSync,
+  symlinkSync,
   unlinkSync,
 } from 'node:fs';
 import { homedir } from 'node:os';
@@ -100,12 +102,14 @@ try {
     chmodSync(dest, 0o700);
     // Copy the entries, not the state directory onto dest: Node 24+ rejects copying a
     // directory onto an existing one when errorOnExist is set.
-    for (const name of readdirSync(dir))
-      cpSync(join(dir, name), join(dest, name), {
-        recursive: true,
-        force: false,
-        errorOnExist: true,
-      });
+    // Recreate top-level links directly: Node 22 and 24 cpSync fail on a link whose
+    // target is missing when that link is itself the copy source.
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const from = join(dir, entry.name);
+      const to = join(dest, entry.name);
+      if (entry.isSymbolicLink()) symlinkSync(resolve(dir, readlinkSync(from)), to);
+      else cpSync(from, to, { recursive: true, force: false, errorOnExist: true });
+    }
     console.log(`Backup copied to ${dest}. Treat it as private; it includes prompts and outputs.`);
   } else if (command === 'help') {
     console.log(
