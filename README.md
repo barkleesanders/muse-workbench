@@ -15,7 +15,7 @@ This is original MIT-licensed code and explanatory prose. It is unaffiliated wit
 Prerequisites: macOS or Linux, Bash, and Node.js 22 or newer with npm. This downloads the versioned release, installs the workbench, and starts it:
 
 ```bash
-npm exec --yes --package https://github.com/barkleesanders/muse-workbench/releases/download/v0.1.0/muse-workbench-0.1.0.tgz -- muse-workbench-setup --start
+npm exec --yes --package https://github.com/barkleesanders/muse-workbench/releases/download/v0.1.1/muse-workbench-0.1.1.tgz -- muse-workbench-setup --start
 ```
 
 This installs `~/.local/bin/workbench` and starts the local UI at **http://127.0.0.1:8787**. Open that address in a browser. Ctrl-C stops the server and interrupts running tasks. Application releases live outside persistent state, so reinstalling does not erase bots or conversations.
@@ -23,17 +23,17 @@ This installs `~/.local/bin/workbench` and starts the local UI at **http://127.0
 To install the official Muse CLI as part of setup:
 
 ```bash
-npm exec --yes --package https://github.com/barkleesanders/muse-workbench/releases/download/v0.1.0/muse-workbench-0.1.0.tgz -- muse-workbench-setup --with-muse --start
+npm exec --yes --package https://github.com/barkleesanders/muse-workbench/releases/download/v0.1.1/muse-workbench-0.1.1.tgz -- muse-workbench-setup --with-muse --start
 ```
 
 That option fetches and runs Meta's official installer, which may update your shell PATH. Muse is a separate product with its own terms. Complete `muse login` in a terminal before selecting the Muse provider. Installation cannot supply login, billing, or model entitlement. The official installation entry point is documented in [Meta's Muse Code announcement](https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2).
 
-No npm dependencies are needed to run the workbench. If you already cloned or downloaded the source, enter its directory and use `bash ./install.sh --start` instead. Release assets and SHA-256 checksums are available on the [v0.1.0 release page](https://github.com/barkleesanders/muse-workbench/releases/tag/v0.1.0).
+No npm dependencies are needed to run the workbench. If you already cloned or downloaded the source, enter its directory and use `bash ./install.sh --start` instead. Release assets and SHA-256 checksums are available on the [v0.1.1 release page](https://github.com/barkleesanders/muse-workbench/releases/tag/v0.1.1).
 
 A release archive also contains the complete installer, runtime, guide, and magazine. After downloading the archive, a single command installs and starts it without a Git checkout:
 
 ```bash
-npm exec --offline --yes --package ./muse-workbench-0.1.0.tgz -- muse-workbench-setup --start
+npm exec --offline --yes --package ./muse-workbench-0.1.1.tgz -- muse-workbench-setup --start
 ```
 
 The archive requires Node.js 22 or newer with npm. `--offline` uses the file you downloaded; it does not contact the npm registry. The optional `--with-muse` flag still downloads the separate official Muse installer.
@@ -210,4 +210,4 @@ Run the development checks above, then build the allowlisted package into a dire
 npm pack --pack-destination /path/to/release-output
 ```
 
-Inspect the archive manifest and test its installation using a fresh prefix and state directory before publishing it. npm generates `muse-workbench-0.1.0.tgz`; its setup command copies the application into the selected prefix, so the npm cache is not the installed application's home. The package remains marked private to prevent accidental publication to the npm registry. GitHub release hosting is a separate publication step.
+Inspect the archive manifest and test its installation using a fresh prefix and state directory before publishing it. npm generates `muse-workbench-0.1.1.tgz`; its setup command copies the application into the selected prefix, so the npm cache is not the installed application's home. The package remains marked private to prevent accidental publication to the npm registry. GitHub release hosting is a separate publication step.

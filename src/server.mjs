@@ -5,6 +5,7 @@ import { Engine } from './engine.mjs';
 import { Store } from './store.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
+const { version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url)));
 const pages = new Map([
   ['/', ['public/index.html', 'text/html']],
   ['/app.js', ['public/app.js', 'text/javascript']],
@@ -51,7 +52,7 @@ export async function startServer({ dir, port = 8787, ...options }) {
         return;
       }
       if (req.method === 'GET' && path === '/api/health') {
-        send(200, { ok: true, version: '0.1.0' });
+        send(200, { ok: true, version });
         return;
       }
       if (req.method === 'GET' && pages.has(path)) {
