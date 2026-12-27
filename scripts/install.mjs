@@ -29,8 +29,9 @@ try {
   if (args.some((x) => !['--start', '--with-muse'].includes(x)))
     throw new Error('Options: --prefix PATH --state PATH --port N --start --with-muse');
   const root = fileURLToPath(new URL('../', import.meta.url));
+  const { version } = JSON.parse(readFileSync(join(root, 'package.json')));
   const base = join(prefix, 'share', 'muse-workbench-app');
-  const release = join(base, `0.1.0-${randomUUID()}`);
+  const release = join(base, `${version}-${randomUUID()}`);
   const launcher = join(prefix, 'bin', 'workbench');
   if (existsSync(launcher) && !readFileSync(launcher, 'utf8').includes('# muse-workbench launcher'))
     throw new Error(`Refusing to replace unrelated command: ${launcher}`);

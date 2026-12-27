@@ -29,6 +29,11 @@ assert.ok(
 assert.ok(mag.includes('@media print'));
 const catalog = JSON.parse(readFileSync(join(root, 'evidence/catalog.json')));
 assert.equal(catalog.artifacts.length, 35);
+const { version } = JSON.parse(readFileSync(join(root, 'package.json')));
+const readme = readFileSync(join(root, 'README.md'), 'utf8');
+const pinned = [...readme.matchAll(/(?:\/v|muse-workbench-|\[v)(\d+\.\d+\.\d+)/g)].map((m) => m[1]);
+assert.ok(pinned.length > 0, 'README names no release version');
+for (const found of pinned) assert.equal(found, version, `README release ${found} != ${version}`);
 const forbidden = [
   /-----BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY-----/,
   /\/Users\/[a-z][a-z0-9_-]+\//i,
